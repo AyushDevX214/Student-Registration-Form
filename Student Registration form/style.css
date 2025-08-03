@@ -1,0 +1,15 @@
+#sub{
+    background-color: green;
+    color:white;
+    border-style:none;
+    border-radius: 5px;
+    padding: 5px 9px;
+}
+#res{
+    background-color: rgb(150, 114, 114);
+    color:white;
+    border-style:none;
+    border-radius: 5px;
+    padding: 5px 9px;
+
+}
